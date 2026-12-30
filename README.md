@@ -74,7 +74,6 @@
 ### 2. 安装依赖
 
 ```powershell
-git clone https://gitlab.rosetta.ericssondevops.com/bo.a.tang/garming_mcp.git
 cd garming_mcp
 python -m venv .venv
 .venv\Scripts\python.exe -m pip install -r requirements.txt
